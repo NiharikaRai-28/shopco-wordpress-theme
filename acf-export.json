@@ -1,0 +1,147 @@
+[
+    {
+        "key": "group_shopco_homepage",
+        "title": "HOMEPAGE CONTENT (SHOP.CO)",
+        "fields": [
+            {
+                "key": "field_tab_announcement",
+                "label": "Announcement",
+                "name": "",
+                "type": "tab",
+                "instructions": "",
+                "required": 0,
+                "conditional_logic": 0,
+                "placement": "top",
+                "endpoint": 0
+            },
+            {
+                "key": "field_announcement_text",
+                "label": "Announcement Text",
+                "name": "announcement_text",
+                "type": "textarea",
+                "instructions": "Enter text or HTML link to display in the top black announcement bar.",
+                "required": 0,
+                "default_value": "Sign up and get 20% off to your first order. <a href=\"#\" class=\"announcement-bar__link\">Sign Up Now</a>",
+                "rows": 2
+            },
+            {
+                "key": "field_tab_hero",
+                "label": "Hero Banner",
+                "name": "",
+                "type": "tab",
+                "placement": "top"
+            },
+            {
+                "key": "field_hero_heading",
+                "label": "Hero Heading",
+                "name": "hero_heading",
+                "type": "text",
+                "instructions": "Main bold heading text for hero banner.",
+                "default_value": "FIND CLOTHES THAT MATCHES YOUR STYLE"
+            },
+            {
+                "key": "field_hero_subheading",
+                "label": "Hero Subheading",
+                "name": "hero_subheading",
+                "type": "textarea",
+                "instructions": "Subheading paragraph text.",
+                "default_value": "Browse through our diverse range of meticulously crafted garments, designed to bring out your individuality and cater to your sense of style.",
+                "rows": 3
+            },
+            {
+                "key": "field_hero_button_text",
+                "label": "Button Text",
+                "name": "hero_button_text",
+                "type": "text",
+                "default_value": "Shop Now"
+            },
+            {
+                "key": "field_hero_button_link",
+                "label": "Button Link URL",
+                "name": "hero_button_link",
+                "type": "text",
+                "default_value": "#new-arrivals"
+            },
+            {
+                "key": "field_hero_image",
+                "label": "Hero Image",
+                "name": "hero_image",
+                "type": "image",
+                "return_format": "array",
+                "preview_size": "medium"
+            },
+            {
+                "key": "field_tab_brands",
+                "label": "Brand Logos",
+                "name": "",
+                "type": "tab",
+                "placement": "top"
+            },
+            {
+                "key": "field_brand_logos",
+                "label": "Brand List",
+                "name": "brand_logos",
+                "type": "repeater",
+                "layout": "table",
+                "button_label": "Add Brand",
+                "sub_fields": [
+                    {
+                        "key": "field_brand_name",
+                        "label": "Brand Name",
+                        "name": "brand_name",
+                        "type": "text"
+                    },
+                    {
+                        "key": "field_brand_icon",
+                        "label": "Brand Logo / Icon",
+                        "name": "brand_icon",
+                        "type": "image",
+                        "return_format": "url"
+                    },
+                    {
+                        "key": "field_brand_link",
+                        "label": "Brand Link",
+                        "name": "brand_link",
+                        "type": "text"
+                    }
+                ]
+            },
+            {
+                "key": "field_tab_new_arrivals",
+                "label": "New Arrivals",
+                "name": "",
+                "type": "tab",
+                "placement": "top"
+            },
+            {
+                "key": "field_new_arrivals_collection",
+                "label": "Connected Collection / Category",
+                "name": "new_arrivals_collection",
+                "type": "select",
+                "instructions": "Select the WooCommerce product category to display under New Arrivals."
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "page_type",
+                    "operator": "==",
+                    "value": "front_page"
+                }
+            ],
+            [
+                {
+                    "param": "page_template",
+                    "operator": "==",
+                    "value": "front-page.php"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "hide_on_screen": ""
+    }
+]
